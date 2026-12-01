@@ -1,0 +1,1466 @@
+{
+  "bench": "results/bench-aws-2026-10-21.json",
+  "report": {
+    "options": {
+      "tailMinutes": 30,
+      "deps": "auto",
+      "internalLatency": false,
+      "wakeServeSeconds": 13.210506,
+      "wakeDepsSeconds": 13.9674143,
+      "suspendSeconds": 3.8479498469999998,
+      "usage": {
+        "StoredBytes": 14704169,
+        "PutRequestsPerCycle": 2,
+        "GetRequestsPerCycle": 8
+      },
+      "prices": {
+        "awakeUsdPerHour": 0.0816,
+        "objectGiBMonth": 0.023,
+        "putPer1k": 0.005,
+        "getPer1k": 0.0004
+      },
+      "sandboxUsdPerHour": 0.012916265410958904
+    },
+    "sessions": {
+      "raw": {
+        "claude": 2676,
+        "codex": 1589,
+        "total": 4265
+      },
+      "subagents": {
+        "claude": 1880,
+        "total": 1880
+      },
+      "roots": {
+        "claude": 917,
+        "codex": 1589,
+        "total": 2506
+      },
+      "orphans": 121,
+      "empty": 0,
+      "expectedRoots": 2506,
+      "simulated": 2506
+    },
+    "quality": {
+      "openTools": 605,
+      "negativeTools": 0,
+      "duplicateTools": 481,
+      "otherTools": {
+        "CronCreate": 36,
+        "CronDelete": 24,
+        "CronList": 7,
+        "EnterPlanMode": 90,
+        "EnterWorktree": 12,
+        "ExitWorktree": 2,
+        "Explore": 1,
+        "LSP": 2,
+        "PushNotification": 4,
+        "ScheduleWakeup": 263,
+        "SendMessage": 4,
+        "SendUserFile": 24,
+        "Skill": 87,
+        "StructuredOutput": 100,
+        "TaskCreate": 2621,
+        "TaskGet": 4,
+        "TaskList": 71,
+        "TaskUpdate": 4801,
+        "TeamCreate": 1,
+        "TodoWrite": 477,
+        "ToolSearch": 613,
+        "WebFetch": 2349,
+        "WebSearch": 908,
+        "Workflow": 1,
+        "_search_branches": 1,
+        "create_goal": 3,
+        "exec": 3,
+        "list_mcp_resource_templates": 10,
+        "list_mcp_resources": 19,
+        "mcp__claude_ai_Notion__notion-create-database": 2,
+        "mcp__claude_ai_Notion__notion-create-pages": 2,
+        "mcp__claude_ai_Notion__notion-create-view": 1,
+        "mcp__claude_ai_Notion__notion-fetch": 25,
+        "mcp__claude_ai_Notion__notion-search": 6,
+        "mcp__codex_apps__github_compare_commits": 1,
+        "mcp__codex_apps__github_create_branch": 2,
+        "mcp__codex_apps__github_create_file": 2,
+        "mcp__codex_apps__github_download_user_content": 1,
+        "mcp__codex_apps__github_fetch": 3,
+        "mcp__codex_apps__github_fetch_commit": 1,
+        "mcp__codex_apps__github_get_repo": 2,
+        "mcp__codex_apps__github_get_user_login": 1,
+        "mcp__codex_apps__github_list_repositories": 1,
+        "mcp__codex_apps__github_search_branches": 1,
+        "mcp__codex_apps__github_search_commits": 2,
+        "mcp__codex_apps__github_search_repositories": 1,
+        "mcp__filesystem__directory_tree": 2,
+        "mcp__filesystem__list_directory": 3,
+        "mcp__ide__executeCode": 17,
+        "mcp__ide__getDiagnostics": 4,
+        "mcp__sequential-thinking__sequentialthinking": 67,
+        "read_mcp_resource": 1,
+        "resume_agent": 8,
+        "update_goal": 1,
+        "update_plan": 1406
+      }
+    },
+    "gaps": {
+      "aiThinking": {
+        "hours": 8157.962479166639,
+        "share": 0.23822208239066278,
+        "gaps": 321888,
+        "p50Seconds": 5.857,
+        "p90Seconds": 24.29
+      },
+      "humanWait": {
+        "hours": 25043.667866944346,
+        "share": 0.7313045046724769,
+        "gaps": 33734,
+        "p50Seconds": 115.811,
+        "p90Seconds": 1414.925
+      },
+      "sessionTail": {
+        "hours": 1253,
+        "share": 0,
+        "gaps": 2506,
+        "p50Seconds": 1800,
+        "p90Seconds": 1800
+      },
+      "toolRunning": {
+        "hours": 1043.5680725001507,
+        "share": 0.03047341293641147,
+        "gaps": 286529,
+        "p50Seconds": 0.253,
+        "p90Seconds": 10.407
+      }
+    },
+    "hiddenWindow": {
+      "inputs": 21308,
+      "p50Seconds": 11.248,
+      "p90Seconds": 37.513,
+      "atLeastServe": 0.4202646893185658,
+      "atLeastDeps": 0.39571991740191476
+    },
+    "configs": [
+      {
+        "name": "never",
+        "label": "never sleep",
+        "policy": "never",
+        "hints": false,
+        "hours": {
+          "awake": 35498.198418611166,
+          "suspending": 0,
+          "waking": 0,
+          "asleep": 0
+        },
+        "suspends": 0,
+        "aborts": 0,
+        "hintWakes": 0,
+        "requestWakes": 0,
+        "unusedHints": 0,
+        "cost": {
+          "awakeUsd": 2896.652990958667,
+          "storageUsd": 0,
+          "requestsUsd": 0,
+          "totalUsd": 2896.652990958667
+        },
+        "perSessionUsd": 1.1558870674216548,
+        "savedVsBaseline": -6.469697914824247,
+        "savedVsNever": 0,
+        "waits": {
+          "visible": 0,
+          "changeVsBaseline": -1,
+          "totalHours": 0,
+          "perSessionSeconds": 0,
+          "byCause": {}
+        },
+        "userMessageWakes": {
+          "count": 0,
+          "hidden": 0,
+          "hiddenRate": null,
+          "visible": {
+            "p50Seconds": 0,
+            "p90Seconds": 0,
+            "p99Seconds": 0,
+            "maxSeconds": 0,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 0
+              },
+              {
+                "leSeconds": 2,
+                "n": 0
+              },
+              {
+                "leSeconds": 5,
+                "n": 0
+              },
+              {
+                "leSeconds": 10,
+                "n": 0
+              },
+              {
+                "leSeconds": 20,
+                "n": 0
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "fixed-15m-nohint",
+        "label": "fixed 15m, no hint",
+        "policy": "fixed",
+        "params": {
+          "afterTurnEnded": "0",
+          "idleTimeout": "15m"
+        },
+        "hints": false,
+        "baseline": true,
+        "hours": {
+          "awake": 4724.365453738611,
+          "suspending": 8.091890399999617,
+          "waking": 18.54608259000016,
+          "asleep": 30765.74107447255
+        },
+        "suspends": 7584,
+        "aborts": 24,
+        "hintWakes": 0,
+        "requestWakes": 5054,
+        "unusedHints": 0,
+        "cost": {
+          "awakeUsd": 387.68187962105645,
+          "storageUsd": 0.013274341071373506,
+          "requestsUsd": 0.09201279999999937,
+          "totalUsd": 387.78716676212764
+        },
+        "perSessionUsd": 0.15474348234721774,
+        "savedVsBaseline": 0,
+        "savedVsNever": 0.8661257775879511,
+        "waits": {
+          "visible": 5054,
+          "changeVsBaseline": 0,
+          "totalHours": 18.54608259000217,
+          "perSessionSeconds": 26.642417128494742,
+          "byCause": {
+            "midTurn": 201,
+            "userMessage": 4853
+          }
+        },
+        "userMessageWakes": {
+          "count": 4877,
+          "hidden": 24,
+          "hiddenRate": 0.004921058027475908,
+          "visible": {
+            "p50Seconds": 13.210506,
+            "p90Seconds": 13.210506,
+            "p99Seconds": 13.210506,
+            "maxSeconds": 13.210506,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 0
+              },
+              {
+                "leSeconds": 2,
+                "n": 0
+              },
+              {
+                "leSeconds": 5,
+                "n": 0
+              },
+              {
+                "leSeconds": 10,
+                "n": 0
+              },
+              {
+                "leSeconds": 20,
+                "n": 4853
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "fixed-15m",
+        "label": "fixed 15m + hint",
+        "policy": "fixed",
+        "params": {
+          "afterTurnEnded": "0",
+          "idleTimeout": "15m"
+        },
+        "hints": true,
+        "hours": {
+          "awake": 5297.557092861654,
+          "suspending": 8.203876282499625,
+          "waking": 18.92771943000016,
+          "asleep": 30177.338997083123
+        },
+        "suspends": 7691,
+        "aborts": 27,
+        "hintWakes": 4944,
+        "requestWakes": 214,
+        "unusedHints": 1092,
+        "cost": {
+          "awakeUsd": 434.49459698765264,
+          "storageUsd": 0.013020466157602844,
+          "requestsUsd": 0.0934155999999996,
+          "totalUsd": 434.60103305381085
+        },
+        "perSessionUsd": 0.17342419515315677,
+        "savedVsBaseline": -0.12072051450944297,
+        "savedVsNever": 0.8499644125788167,
+        "waits": {
+          "visible": 2311,
+          "changeVsBaseline": -0.5427384250098931,
+          "totalHours": 3.829267046111111,
+          "perSessionSeconds": 5.500942284916201,
+          "byCause": {
+            "midTurn": 204,
+            "userMessage": 2107
+          }
+        },
+        "userMessageWakes": {
+          "count": 3888,
+          "hidden": 1781,
+          "hiddenRate": 0.4580761316872428,
+          "visible": {
+            "p50Seconds": 5.264506,
+            "p90Seconds": 9.234506,
+            "p99Seconds": 10.936506,
+            "maxSeconds": 13.210506,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 166
+              },
+              {
+                "leSeconds": 2,
+                "n": 210
+              },
+              {
+                "leSeconds": 5,
+                "n": 624
+              },
+              {
+                "leSeconds": 10,
+                "n": 1008
+              },
+              {
+                "leSeconds": 20,
+                "n": 99
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "fixed-5m",
+        "label": "fixed 5m + hint",
+        "policy": "fixed",
+        "params": {
+          "afterTurnEnded": "0",
+          "idleTimeout": "5m"
+        },
+        "hints": true,
+        "hours": {
+          "awake": 3653.4189754597164,
+          "suspending": 14.069345089721761,
+          "waking": 38.94897519000011,
+          "asleep": 31799.38113400211
+        },
+        "suspends": 13233,
+        "aborts": 113,
+        "hintWakes": 10137,
+        "requestWakes": 477,
+        "unusedHints": 2662,
+        "cost": {
+          "awakeUsd": 302.4452833323385,
+          "storageUsd": 0.013720320599772302,
+          "requestsUsd": 0.16629480000000246,
+          "totalUsd": 302.6252984529393
+        },
+        "perSessionUsd": 0.12076029467395823,
+        "savedVsBaseline": 0.2196098159210808,
+        "savedVsNever": 0.8955258709284389,
+        "waits": {
+          "visible": 4595,
+          "changeVsBaseline": -0.09081915314602296,
+          "totalHours": 7.6200111305555485,
+          "perSessionSeconds": 10.946544321628082,
+          "byCause": {
+            "midTurn": 443,
+            "userMessage": 4152
+          }
+        },
+        "userMessageWakes": {
+          "count": 7609,
+          "hidden": 3457,
+          "hiddenRate": 0.4543303982126429,
+          "visible": {
+            "p50Seconds": 5.022506,
+            "p90Seconds": 9.327506,
+            "p99Seconds": 12.134506,
+            "maxSeconds": 13.210506,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 342
+              },
+              {
+                "leSeconds": 2,
+                "n": 377
+              },
+              {
+                "leSeconds": 5,
+                "n": 1335
+              },
+              {
+                "leSeconds": 10,
+                "n": 1892
+              },
+              {
+                "leSeconds": 20,
+                "n": 206
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "fixed-2m",
+        "label": "fixed 2m + hint",
+        "policy": "fixed",
+        "params": {
+          "afterTurnEnded": "0",
+          "idleTimeout": "2m"
+        },
+        "hints": true,
+        "hours": {
+          "awake": 2745.824740780556,
+          "suspending": 23.982683719166097,
+          "waking": 72.6394350749994,
+          "asleep": 32670.696863445162
+        },
+        "suspends": 22634,
+        "aborts": 333,
+        "hintWakes": 18141,
+        "requestWakes": 1654,
+        "unusedHints": 6689,
+        "cost": {
+          "awakeUsd": 231.94366374129808,
+          "storageUsd": 0.014096262857931596,
+          "requestsUsd": 0.28968400000000705,
+          "totalUsd": 232.247444004155
+        },
+        "perSessionUsd": 0.09267655387236831,
+        "savedVsBaseline": 0.40109559080221496,
+        "savedVsNever": 0.9198221379194989,
+        "waits": {
+          "visible": 7812,
+          "changeVsBaseline": 0.5457063711911357,
+          "totalHours": 14.945304408889356,
+          "perSessionSeconds": 21.469711042299156,
+          "byCause": {
+            "midTurn": 1471,
+            "userMessage": 6341
+          }
+        },
+        "userMessageWakes": {
+          "count": 11794,
+          "hidden": 5453,
+          "hiddenRate": 0.46235373918941836,
+          "visible": {
+            "p50Seconds": 5.230506,
+            "p90Seconds": 9.600506,
+            "p99Seconds": 13.210506,
+            "maxSeconds": 13.210506,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 501
+              },
+              {
+                "leSeconds": 2,
+                "n": 554
+              },
+              {
+                "leSeconds": 5,
+                "n": 1960
+              },
+              {
+                "leSeconds": 10,
+                "n": 2856
+              },
+              {
+                "leSeconds": 20,
+                "n": 470
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "adaptive",
+        "label": "adaptive (15m mid-turn, 2m after the turn) + hint",
+        "policy": "fixed",
+        "params": {
+          "afterTurnEnded": "2m",
+          "idleTimeout": "15m"
+        },
+        "hints": true,
+        "hours": {
+          "awake": 3215.9176254586077,
+          "suspending": 19.12356240083288,
+          "waking": 56.12630257499978,
+          "asleep": 32215.846103139967
+        },
+        "suspends": 17978,
+        "aborts": 177,
+        "hintWakes": 15081,
+        "requestWakes": 214,
+        "unusedHints": 4946,
+        "cost": {
+          "awakeUsd": 268.55926721945093,
+          "storageUsd": 0.013900010665786408,
+          "requestsUsd": 0.2287240000000073,
+          "totalUsd": 268.80189123011684
+        },
+        "perSessionUsd": 0.10726332451321502,
+        "savedVsBaseline": 0.30683139033581663,
+        "savedVsNever": 0.9072025913807663,
+        "waits": {
+          "visible": 5812,
+          "changeVsBaseline": 0.14998021369212505,
+          "totalHours": 8.815174964444447,
+          "perSessionSeconds": 12.663459645650443,
+          "byCause": {
+            "midTurn": 210,
+            "userMessage": 5602
+          }
+        },
+        "userMessageWakes": {
+          "count": 10319,
+          "hidden": 4717,
+          "hiddenRate": 0.4571179377846691,
+          "visible": {
+            "p50Seconds": 5.026506,
+            "p90Seconds": 9.234506,
+            "p99Seconds": 11.137506,
+            "maxSeconds": 13.210506,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 457
+              },
+              {
+                "leSeconds": 2,
+                "n": 510
+              },
+              {
+                "leSeconds": 5,
+                "n": 1801
+              },
+              {
+                "leSeconds": 10,
+                "n": 2572
+              },
+              {
+                "leSeconds": 20,
+                "n": 262
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "atScale": {
+      "basis": "Simulated at $0.0816/h (one m7g.large on demand); the benched sandbox costs $0.0129/h, so savings scale by 0.158.",
+      "scale": 0.15828756631077087,
+      "unscaledShare": 0.0002715075435592148,
+      "rows": [
+        {
+          "config": "never",
+          "savedPerSessionReferenceUsd": -1.001143585074437,
+          "savedPerSessionUsd": -0.15846858160907282,
+          "perYearUsd": {
+            "100M": -15846858.160907282,
+            "10M": -1584685.8160907282,
+            "1M": -158468.5816090728
+          }
+        },
+        {
+          "config": "fixed-15m",
+          "savedPerSessionReferenceUsd": -0.018680712805939026,
+          "savedPerSessionUsd": -0.00295692456700254,
+          "perYearUsd": {
+            "100M": -295692.456700254,
+            "10M": -29569.2456700254,
+            "1M": -2956.9245670025402
+          }
+        },
+        {
+          "config": "fixed-5m",
+          "savedPerSessionReferenceUsd": 0.033983187673259516,
+          "savedPerSessionUsd": 0.005379116072282437,
+          "perYearUsd": {
+            "100M": 537911.6072282437,
+            "10M": 53791.16072282437,
+            "1M": 5379.116072282437
+          }
+        },
+        {
+          "config": "fixed-2m",
+          "savedPerSessionReferenceUsd": 0.06206692847484943,
+          "savedPerSessionUsd": 0.009824423056668603,
+          "perYearUsd": {
+            "100M": 982442.3056668603,
+            "10M": 98244.23056668602,
+            "1M": 9824.423056668602
+          }
+        },
+        {
+          "config": "adaptive",
+          "savedPerSessionReferenceUsd": 0.04748015783400272,
+          "savedPerSessionUsd": 0.007515518631595573,
+          "perYearUsd": {
+            "100M": 751551.8631595573,
+            "10M": 75155.18631595574,
+            "1M": 7515.518631595573
+          }
+        }
+      ]
+    },
+    "assumptions": [
+      "One sandbox per session group (a session and its subagents, grouped by session id), awake from its first event; deleted 30m0s after its last event (the session tail), snapshot included.",
+      "Only what the gateway sees is activity: sandbox tool calls (Bash, Read, Edit, exec_command, apply_patch, ...) starting and ending, wake-hints, and wakes finishing. Model text, reasoning, web and MCP tools are invisible to it.",
+      "A running sandbox call keeps the sandbox awake (the policy's command veto), however long it runs; the emitted-to-result span counts, approval prompts included.",
+      "A person's input is the user message that starts a user-initiated round, or an answer to AskUserQuestion; with hints the harness sends a wake-hint then, which also counts as activity. Turn-ended is sent at a turn's last agent-side instant in every config.",
+      "Wakes take the bench's averages: 13.2s to serving, 14.0s to dependencies; a suspend takes 3.8s and is billed awake. A call during a suspend cuts it short at no wait.",
+      "Calls needing dependencies: auto (the trace has no executables, so shell calls can't be told apart).",
+      "Holds are closed-loop: a held call delays everything after it in its session.",
+      "Hints are always delivered; the policy decides instantly (the controller polls every few seconds); the operation limiter and cluster capacity are ignored.",
+      "Asleep, a sandbox pays for 14.7 MB in S3 (snapshot plus dependency archive, not shared); each suspend makes 2 PUT-class and each wake 8 GET-class requests.",
+      "Prices: $0.0816/h awake (one m7g.large on demand), S3 $0.023/GB-month, $0.0050 per 1k PUT, $0.0004 per 1k GET (AWS us-east-1 list prices). No provisioning cost.",
+      "Extrapolation multiplies per-session savings at the reference price by the benched sandbox's price over the reference; storage and request costs are scaled with it although they don't depend on the sandbox's size (see their share)."
+    ],
+    "perProvider": {
+      "claude": {
+        "sessions": 917,
+        "baselineUsd": 173.59594627404357,
+        "bestSavedVsBaseline": 0.34039879820008834
+      },
+      "codex": {
+        "sessions": 1589,
+        "baselineUsd": 214.19122048808242,
+        "bestSavedVsBaseline": 0.45028863019735843
+      }
+    }
+  },
+  "depsShellSensitivity": {
+    "options": {
+      "tailMinutes": 30,
+      "deps": "shell",
+      "internalLatency": false,
+      "wakeServeSeconds": 13.210506,
+      "wakeDepsSeconds": 13.9674143,
+      "suspendSeconds": 3.8479498469999998,
+      "usage": {
+        "StoredBytes": 14704169,
+        "PutRequestsPerCycle": 2,
+        "GetRequestsPerCycle": 8
+      },
+      "prices": {
+        "awakeUsdPerHour": 0.0816,
+        "objectGiBMonth": 0.023,
+        "putPer1k": 0.005,
+        "getPer1k": 0.0004
+      },
+      "sandboxUsdPerHour": 0.012916265410958904
+    },
+    "sessions": {
+      "raw": {
+        "claude": 2676,
+        "codex": 1589,
+        "total": 4265
+      },
+      "subagents": {
+        "claude": 1880,
+        "total": 1880
+      },
+      "roots": {
+        "claude": 917,
+        "codex": 1589,
+        "total": 2506
+      },
+      "orphans": 121,
+      "empty": 0,
+      "expectedRoots": 2506,
+      "simulated": 2506
+    },
+    "quality": {
+      "openTools": 605,
+      "negativeTools": 0,
+      "duplicateTools": 481,
+      "otherTools": {
+        "CronCreate": 36,
+        "CronDelete": 24,
+        "CronList": 7,
+        "EnterPlanMode": 90,
+        "EnterWorktree": 12,
+        "ExitWorktree": 2,
+        "Explore": 1,
+        "LSP": 2,
+        "PushNotification": 4,
+        "ScheduleWakeup": 263,
+        "SendMessage": 4,
+        "SendUserFile": 24,
+        "Skill": 87,
+        "StructuredOutput": 100,
+        "TaskCreate": 2621,
+        "TaskGet": 4,
+        "TaskList": 71,
+        "TaskUpdate": 4801,
+        "TeamCreate": 1,
+        "TodoWrite": 477,
+        "ToolSearch": 613,
+        "WebFetch": 2349,
+        "WebSearch": 908,
+        "Workflow": 1,
+        "_search_branches": 1,
+        "create_goal": 3,
+        "exec": 3,
+        "list_mcp_resource_templates": 10,
+        "list_mcp_resources": 19,
+        "mcp__claude_ai_Notion__notion-create-database": 2,
+        "mcp__claude_ai_Notion__notion-create-pages": 2,
+        "mcp__claude_ai_Notion__notion-create-view": 1,
+        "mcp__claude_ai_Notion__notion-fetch": 25,
+        "mcp__claude_ai_Notion__notion-search": 6,
+        "mcp__codex_apps__github_compare_commits": 1,
+        "mcp__codex_apps__github_create_branch": 2,
+        "mcp__codex_apps__github_create_file": 2,
+        "mcp__codex_apps__github_download_user_content": 1,
+        "mcp__codex_apps__github_fetch": 3,
+        "mcp__codex_apps__github_fetch_commit": 1,
+        "mcp__codex_apps__github_get_repo": 2,
+        "mcp__codex_apps__github_get_user_login": 1,
+        "mcp__codex_apps__github_list_repositories": 1,
+        "mcp__codex_apps__github_search_branches": 1,
+        "mcp__codex_apps__github_search_commits": 2,
+        "mcp__codex_apps__github_search_repositories": 1,
+        "mcp__filesystem__directory_tree": 2,
+        "mcp__filesystem__list_directory": 3,
+        "mcp__ide__executeCode": 17,
+        "mcp__ide__getDiagnostics": 4,
+        "mcp__sequential-thinking__sequentialthinking": 67,
+        "read_mcp_resource": 1,
+        "resume_agent": 8,
+        "update_goal": 1,
+        "update_plan": 1406
+      }
+    },
+    "gaps": {
+      "aiThinking": {
+        "hours": 8157.962479166639,
+        "share": 0.23822208239066278,
+        "gaps": 321888,
+        "p50Seconds": 5.857,
+        "p90Seconds": 24.29
+      },
+      "humanWait": {
+        "hours": 25043.667866944346,
+        "share": 0.7313045046724769,
+        "gaps": 33734,
+        "p50Seconds": 115.811,
+        "p90Seconds": 1414.925
+      },
+      "sessionTail": {
+        "hours": 1253,
+        "share": 0,
+        "gaps": 2506,
+        "p50Seconds": 1800,
+        "p90Seconds": 1800
+      },
+      "toolRunning": {
+        "hours": 1043.5680725001507,
+        "share": 0.03047341293641147,
+        "gaps": 286529,
+        "p50Seconds": 0.253,
+        "p90Seconds": 10.407
+      }
+    },
+    "hiddenWindow": {
+      "inputs": 21308,
+      "p50Seconds": 11.248,
+      "p90Seconds": 37.513,
+      "atLeastServe": 0.4202646893185658,
+      "atLeastDeps": 0.39571991740191476
+    },
+    "configs": [
+      {
+        "name": "never",
+        "label": "never sleep",
+        "policy": "never",
+        "hints": false,
+        "hours": {
+          "awake": 35498.198418611166,
+          "suspending": 0,
+          "waking": 0,
+          "asleep": 0
+        },
+        "suspends": 0,
+        "aborts": 0,
+        "hintWakes": 0,
+        "requestWakes": 0,
+        "unusedHints": 0,
+        "cost": {
+          "awakeUsd": 2896.652990958667,
+          "storageUsd": 0,
+          "requestsUsd": 0,
+          "totalUsd": 2896.652990958667
+        },
+        "perSessionUsd": 1.1558870674216548,
+        "savedVsBaseline": -6.468313465883483,
+        "savedVsNever": 0,
+        "waits": {
+          "visible": 0,
+          "changeVsBaseline": -1,
+          "totalHours": 0,
+          "perSessionSeconds": 0,
+          "byCause": {}
+        },
+        "userMessageWakes": {
+          "count": 0,
+          "hidden": 0,
+          "hiddenRate": null,
+          "visible": {
+            "p50Seconds": 0,
+            "p90Seconds": 0,
+            "p99Seconds": 0,
+            "maxSeconds": 0,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 0
+              },
+              {
+                "leSeconds": 2,
+                "n": 0
+              },
+              {
+                "leSeconds": 5,
+                "n": 0
+              },
+              {
+                "leSeconds": 10,
+                "n": 0
+              },
+              {
+                "leSeconds": 20,
+                "n": 0
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "fixed-15m-nohint",
+        "label": "fixed 15m, no hint",
+        "policy": "fixed",
+        "params": {
+          "afterTurnEnded": "0",
+          "idleTimeout": "15m"
+        },
+        "hints": false,
+        "baseline": true,
+        "hours": {
+          "awake": 4725.246416759714,
+          "suspending": 8.091890399999617,
+          "waking": 18.54608259000016,
+          "asleep": 30765.74107447255
+        },
+        "suspends": 7584,
+        "aborts": 24,
+        "hintWakes": 0,
+        "requestWakes": 5054,
+        "unusedHints": 0,
+        "cost": {
+          "awakeUsd": 387.7537662035803,
+          "storageUsd": 0.013274341071373506,
+          "requestsUsd": 0.09201279999999937,
+          "totalUsd": 387.8590533446496
+        },
+        "perSessionUsd": 0.15477216813433745,
+        "savedVsBaseline": 0,
+        "savedVsNever": 0.8661009604687633,
+        "waits": {
+          "visible": 5068,
+          "changeVsBaseline": 0,
+          "totalHours": 19.42704561111041,
+          "perSessionSeconds": 27.90796656025438,
+          "byCause": {
+            "deps": 14,
+            "midTurn": 201,
+            "userMessage": 4853
+          }
+        },
+        "userMessageWakes": {
+          "count": 4877,
+          "hidden": 24,
+          "hiddenRate": 0.004921058027475908,
+          "visible": {
+            "p50Seconds": 13.967414,
+            "p90Seconds": 13.967414,
+            "p99Seconds": 13.967414,
+            "maxSeconds": 13.967414,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 0
+              },
+              {
+                "leSeconds": 2,
+                "n": 0
+              },
+              {
+                "leSeconds": 5,
+                "n": 0
+              },
+              {
+                "leSeconds": 10,
+                "n": 0
+              },
+              {
+                "leSeconds": 20,
+                "n": 4853
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "fixed-15m",
+        "label": "fixed 15m + hint",
+        "policy": "fixed",
+        "params": {
+          "afterTurnEnded": "0",
+          "idleTimeout": "15m"
+        },
+        "hints": true,
+        "hours": {
+          "awake": 5297.995593097767,
+          "suspending": 8.203876282499625,
+          "waking": 18.92771943000016,
+          "asleep": 30177.338997083123
+        },
+        "suspends": 7691,
+        "aborts": 27,
+        "hintWakes": 4944,
+        "requestWakes": 214,
+        "unusedHints": 1092,
+        "cost": {
+          "awakeUsd": 434.5303786069195,
+          "storageUsd": 0.013020466157602844,
+          "requestsUsd": 0.0934155999999996,
+          "totalUsd": 434.6368146730773
+        },
+        "perSessionUsd": 0.17343847353275232,
+        "savedVsBaseline": -0.12060505208024937,
+        "savedVsNever": 0.849952059832603,
+        "waits": {
+          "visible": 2438,
+          "changeVsBaseline": -0.5189423835832676,
+          "totalHours": 4.267767282222209,
+          "perSessionSeconds": 6.130870796488409,
+          "byCause": {
+            "deps": 13,
+            "midTurn": 204,
+            "userMessage": 2221
+          }
+        },
+        "userMessageWakes": {
+          "count": 3888,
+          "hidden": 1667,
+          "hiddenRate": 0.4287551440329218,
+          "visible": {
+            "p50Seconds": 5.672414,
+            "p90Seconds": 9.815414,
+            "p99Seconds": 11.647414,
+            "maxSeconds": 13.967414,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 160
+              },
+              {
+                "leSeconds": 2,
+                "n": 178
+              },
+              {
+                "leSeconds": 5,
+                "n": 628
+              },
+              {
+                "leSeconds": 10,
+                "n": 1069
+              },
+              {
+                "leSeconds": 20,
+                "n": 186
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "fixed-5m",
+        "label": "fixed 5m + hint",
+        "policy": "fixed",
+        "params": {
+          "afterTurnEnded": "0",
+          "idleTimeout": "5m"
+        },
+        "hints": true,
+        "hours": {
+          "awake": 3654.2668129258327,
+          "suspending": 14.069345089721761,
+          "waking": 38.94897519000011,
+          "asleep": 31799.38113400211
+        },
+        "suspends": 13233,
+        "aborts": 113,
+        "hintWakes": 10137,
+        "requestWakes": 477,
+        "unusedHints": 2662,
+        "cost": {
+          "awakeUsd": 302.5144668695729,
+          "storageUsd": 0.013720320599772302,
+          "requestsUsd": 0.16629480000000246,
+          "totalUsd": 302.69448199017324
+        },
+        "perSessionUsd": 0.12078790183167327,
+        "savedVsBaseline": 0.21957608213620727,
+        "savedVsNever": 0.8955019869708334,
+        "waits": {
+          "visible": 4792,
+          "changeVsBaseline": -0.05445935280189424,
+          "totalHours": 8.467848596666675,
+          "perSessionSeconds": 12.164507162011185,
+          "byCause": {
+            "deps": 21,
+            "midTurn": 443,
+            "userMessage": 4328
+          }
+        },
+        "userMessageWakes": {
+          "count": 7609,
+          "hidden": 3281,
+          "hiddenRate": 0.4311998948613484,
+          "visible": {
+            "p50Seconds": 5.537414,
+            "p90Seconds": 9.867506,
+            "p99Seconds": 12.693414,
+            "maxSeconds": 13.967414,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 279
+              },
+              {
+                "leSeconds": 2,
+                "n": 339
+              },
+              {
+                "leSeconds": 5,
+                "n": 1267
+              },
+              {
+                "leSeconds": 10,
+                "n": 2059
+              },
+              {
+                "leSeconds": 20,
+                "n": 384
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "fixed-2m",
+        "label": "fixed 2m + hint",
+        "policy": "fixed",
+        "params": {
+          "afterTurnEnded": "0",
+          "idleTimeout": "2m"
+        },
+        "hints": true,
+        "hours": {
+          "awake": 2747.119309904444,
+          "suspending": 23.982683719166097,
+          "waking": 72.6394350749994,
+          "asleep": 32670.696863445162
+        },
+        "suspends": 22634,
+        "aborts": 333,
+        "hintWakes": 18141,
+        "requestWakes": 1654,
+        "unusedHints": 6689,
+        "cost": {
+          "awakeUsd": 232.04930058180724,
+          "storageUsd": 0.014096262857931596,
+          "requestsUsd": 0.28968400000000705,
+          "totalUsd": 232.35308084466433
+        },
+        "perSessionUsd": 0.0927187074400097,
+        "savedVsBaseline": 0.4009342341219078,
+        "savedVsNever": 0.9197856693328788,
+        "waits": {
+          "visible": 8107,
+          "changeVsBaseline": 0.5996448303078137,
+          "totalHours": 16.239873532778027,
+          "perSessionSeconds": 23.329427261772107,
+          "byCause": {
+            "deps": 34,
+            "midTurn": 1471,
+            "userMessage": 6602
+          }
+        },
+        "userMessageWakes": {
+          "count": 11794,
+          "hidden": 5192,
+          "hiddenRate": 0.4402238426318467,
+          "visible": {
+            "p50Seconds": 5.7155059999999995,
+            "p90Seconds": 10.134414,
+            "p99Seconds": 13.967414,
+            "maxSeconds": 13.967414,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 416
+              },
+              {
+                "leSeconds": 2,
+                "n": 508
+              },
+              {
+                "leSeconds": 5,
+                "n": 1870
+              },
+              {
+                "leSeconds": 10,
+                "n": 3090
+              },
+              {
+                "leSeconds": 20,
+                "n": 718
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "adaptive",
+        "label": "adaptive (15m mid-turn, 2m after the turn) + hint",
+        "policy": "fixed",
+        "params": {
+          "afterTurnEnded": "2m",
+          "idleTimeout": "15m"
+        },
+        "hints": true,
+        "hours": {
+          "awake": 3217.00852023194,
+          "suspending": 19.12356240083288,
+          "waking": 56.12630257499978,
+          "asleep": 32215.846103139967
+        },
+        "suspends": 17978,
+        "aborts": 177,
+        "hintWakes": 15081,
+        "requestWakes": 214,
+        "unusedHints": 4946,
+        "cost": {
+          "awakeUsd": 268.648284232955,
+          "storageUsd": 0.013900010665786408,
+          "requestsUsd": 0.2287240000000073,
+          "totalUsd": 268.89090824362046
+        },
+        "perSessionUsd": 0.10729884606688765,
+        "savedVsBaseline": 0.3067303549449822,
+        "savedVsNever": 0.9071718603909718,
+        "waits": {
+          "visible": 6070,
+          "changeVsBaseline": 0.19771112865035517,
+          "totalHours": 9.906069737777784,
+          "perSessionSeconds": 14.230587013567447,
+          "byCause": {
+            "deps": 22,
+            "midTurn": 210,
+            "userMessage": 5838
+          }
+        },
+        "userMessageWakes": {
+          "count": 10319,
+          "hidden": 4481,
+          "hiddenRate": 0.4342475046031592,
+          "visible": {
+            "p50Seconds": 5.542414,
+            "p90Seconds": 9.810414,
+            "p99Seconds": 11.689414,
+            "maxSeconds": 13.967414,
+            "buckets": [
+              {
+                "leSeconds": 1,
+                "n": 378
+              },
+              {
+                "leSeconds": 2,
+                "n": 457
+              },
+              {
+                "leSeconds": 5,
+                "n": 1716
+              },
+              {
+                "leSeconds": 10,
+                "n": 2798
+              },
+              {
+                "leSeconds": 20,
+                "n": 489
+              },
+              {
+                "leSeconds": 30,
+                "n": 0
+              },
+              {
+                "leSeconds": 60,
+                "n": 0
+              },
+              {
+                "leSeconds": 0,
+                "n": 0
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "atScale": {
+      "basis": "Simulated at $0.0816/h (one m7g.large on demand); the benched sandbox costs $0.0129/h, so savings scale by 0.158.",
+      "scale": 0.15828756631077087,
+      "unscaledShare": 0.00027145722180117645,
+      "rows": [
+        {
+          "config": "never",
+          "savedPerSessionReferenceUsd": -1.0011148992873173,
+          "savedPerSessionUsd": -0.15846404100564196,
+          "perYearUsd": {
+            "100M": -15846404.100564197,
+            "10M": -1584640.4100564197,
+            "1M": -158464.04100564195
+          }
+        },
+        {
+          "config": "fixed-15m",
+          "savedPerSessionReferenceUsd": -0.01866630539841488,
+          "savedPerSessionUsd": -0.0029546440535286956,
+          "perYearUsd": {
+            "100M": -295464.40535286954,
+            "10M": -29546.440535286954,
+            "1M": -2954.6440535286956
+          }
+        },
+        {
+          "config": "fixed-5m",
+          "savedPerSessionReferenceUsd": 0.03398426630266417,
+          "savedPerSessionUsd": 0.005379286805905851,
+          "perYearUsd": {
+            "100M": 537928.6805905851,
+            "10M": 53792.86805905851,
+            "1M": 5379.286805905851
+          }
+        },
+        {
+          "config": "fixed-2m",
+          "savedPerSessionReferenceUsd": 0.06205346069432774,
+          "savedPerSessionUsd": 0.009822291274466216,
+          "perYearUsd": {
+            "100M": 982229.1274466215,
+            "10M": 98222.91274466216,
+            "1M": 9822.291274466215
+          }
+        },
+        {
+          "config": "adaptive",
+          "savedPerSessionReferenceUsd": 0.047473322067449794,
+          "savedPerSessionUsd": 0.0075144366147440415,
+          "perYearUsd": {
+            "100M": 751443.6614744042,
+            "10M": 75144.36614744042,
+            "1M": 7514.436614744041
+          }
+        }
+      ]
+    },
+    "assumptions": [
+      "One sandbox per session group (a session and its subagents, grouped by session id), awake from its first event; deleted 30m0s after its last event (the session tail), snapshot included.",
+      "Only what the gateway sees is activity: sandbox tool calls (Bash, Read, Edit, exec_command, apply_patch, ...) starting and ending, wake-hints, and wakes finishing. Model text, reasoning, web and MCP tools are invisible to it.",
+      "A running sandbox call keeps the sandbox awake (the policy's command veto), however long it runs; the emitted-to-result span counts, approval prompts included.",
+      "A person's input is the user message that starts a user-initiated round, or an answer to AskUserQuestion; with hints the harness sends a wake-hint then, which also counts as activity. Turn-ended is sent at a turn's last agent-side instant in every config.",
+      "Wakes take the bench's averages: 13.2s to serving, 14.0s to dependencies; a suspend takes 3.8s and is billed awake. A call during a suspend cuts it short at no wait.",
+      "Calls needing dependencies: shell (the trace has no executables, so shell calls can't be told apart).",
+      "Holds are closed-loop: a held call delays everything after it in its session.",
+      "Hints are always delivered; the policy decides instantly (the controller polls every few seconds); the operation limiter and cluster capacity are ignored.",
+      "Asleep, a sandbox pays for 14.7 MB in S3 (snapshot plus dependency archive, not shared); each suspend makes 2 PUT-class and each wake 8 GET-class requests.",
+      "Prices: $0.0816/h awake (one m7g.large on demand), S3 $0.023/GB-month, $0.0050 per 1k PUT, $0.0004 per 1k GET (AWS us-east-1 list prices). No provisioning cost.",
+      "Extrapolation multiplies per-session savings at the reference price by the benched sandbox's price over the reference; storage and request costs are scaled with it although they don't depend on the sandbox's size (see their share)."
+    ],
+    "perProvider": {
+      "claude": {
+        "sessions": 917,
+        "baselineUsd": 173.62579930029946,
+        "bestSavedVsBaseline": 0.34029364639370674
+      },
+      "codex": {
+        "sessions": 1589,
+        "baselineUsd": 214.23325404434928,
+        "bestSavedVsBaseline": 0.45008052824563965
+      }
+    }
+  }
+}

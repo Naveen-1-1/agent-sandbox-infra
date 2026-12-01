@@ -1,0 +1,1145 @@
+{
+  "env": "aws",
+  "startedAt": "2026-10-21T21:07:21.312718Z",
+  "finishedAt": "2026-10-21T21:16:17.057598Z",
+  "platform": {
+    "commit": "0ddadd4",
+    "kubernetes": "v1.35.8-eks-b9510e3",
+    "toolsMode": "image",
+    "runtimeImage": "<account-id>.dkr.ecr.us-east-2.amazonaws.com/sbx-bench-20261021/sbx-runtime:dev-d0ec69e64397",
+    "nodes": [
+      {
+        "name": "node-a",
+        "instanceType": "m7i-flex.large",
+        "arch": "amd64",
+        "cpu": "1930m",
+        "memory": "7275012Ki"
+      },
+      {
+        "name": "node-b",
+        "instanceType": "m7i-flex.large",
+        "arch": "amd64",
+        "cpu": "1930m",
+        "memory": "7275008Ki"
+      }
+    ]
+  },
+  "options": {
+    "cycles": 10,
+    "thinkingSeconds": 10
+  },
+  "repos": [
+    {
+      "name": "graphql-js",
+      "url": "https://github.com/graphql/graphql-js.git",
+      "commit": "106e879974bc9b0f5c7cb233d68c237d1c81bbc4",
+      "profile": "npm",
+      "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+      "command": "npm run --silent testonly",
+      "edit": "README.md",
+      "workspace": "sbx-workspaces/bench-graphql-js",
+      "firstRun": {
+        "provisionSeconds": 11.536401917,
+        "filesReadySeconds": 8.831596,
+        "servingSeconds": 11.41777,
+        "depsInstallSeconds": 4.10551,
+        "depsSource": "Install",
+        "commandSeconds": 4.216749667,
+        "commandOutput": "….308963ms)\n✔ Validate: Limit maximum number of validation errors (1.522556ms)\n▶ operation and variable definition descriptions\n  ✔ validates operation with description and variable descriptions (1.005578ms)\n✔ operation and variable definition descriptions (1.044162ms)\nℹ tests 3110\nℹ suites 405\nℹ pass 3110\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 3595.517568"
+      },
+      "firstSuspend": {
+        "n": 0,
+        "hinted": false,
+        "suspendSeconds": 5.481222875,
+        "bundleBytes": 644,
+        "filesReadySeconds": 13.391717,
+        "servingSeconds": 15.691727,
+        "depsReadySeconds": 16.862578,
+        "depsSource": "Cache",
+        "agentWaitSeconds": 16.927,
+        "commandSeconds": 21.090790083999998,
+        "s3": {
+          "putClass": 3,
+          "getClass": 9,
+          "byOp": {
+            "broker head": 4,
+            "controller get": 1,
+            "controller head": 1,
+            "controller put": 1,
+            "pods get bases": 1,
+            "pods get deps": 1,
+            "pods get snapshots": 1,
+            "pods put deps": 1,
+            "pods put snapshots": 1
+          }
+        },
+        "sidecar": {
+          "cpuSeconds": 1.13,
+          "peakRssBytes": 49917952,
+          "cgroupPeakBytes": 221995008
+        },
+        "agent": {
+          "cpuSeconds": 0.02,
+          "peakRssBytes": 11399168
+        },
+        "node": "node-a"
+      },
+      "depArchiveBytes": 19953413,
+      "sandboxUsdPerHour": 0.012916265410958904,
+      "cycles": [
+        {
+          "n": 1,
+          "hinted": true,
+          "suspendSeconds": 3.4217997909999998,
+          "bundleBytes": 649,
+          "filesReadySeconds": 8.506021,
+          "servingSeconds": 10.832036,
+          "depsReadySeconds": 11.963549,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 2.214,
+          "commandSeconds": 6.452176875,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 1.14,
+            "peakRssBytes": 54833152,
+            "cgroupPeakBytes": 220520448
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11427840
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 2,
+          "hinted": false,
+          "suspendSeconds": 4.217972541,
+          "bundleBytes": 650,
+          "filesReadySeconds": 9.601865,
+          "servingSeconds": 11.894102,
+          "depsReadySeconds": 13.12538,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 14.086,
+          "commandSeconds": 18.332612625,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 1.16,
+            "peakRssBytes": 51249152,
+            "cgroupPeakBytes": 221593600
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11403264
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 3,
+          "hinted": true,
+          "suspendSeconds": 3.655897459,
+          "bundleBytes": 653,
+          "filesReadySeconds": 13.791467,
+          "servingSeconds": 16.758608,
+          "depsReadySeconds": 17.952516,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 8.874,
+          "commandSeconds": 13.114416042,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 1.15,
+            "peakRssBytes": 49532928,
+            "cgroupPeakBytes": 221380608
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11431936
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 4,
+          "hinted": false,
+          "suspendSeconds": 3.617556041,
+          "bundleBytes": 657,
+          "filesReadySeconds": 11.720832,
+          "servingSeconds": 14.88437,
+          "depsReadySeconds": 15.993761,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 16.101,
+          "commandSeconds": 20.199755834,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 1.09,
+            "peakRssBytes": 49946624,
+            "cgroupPeakBytes": 221732864
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11440128
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 5,
+          "hinted": true,
+          "suspendSeconds": 3.696904666,
+          "bundleBytes": 659,
+          "filesReadySeconds": 11.734852,
+          "servingSeconds": 14.990101,
+          "depsReadySeconds": 16.202541,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 7.151,
+          "commandSeconds": 11.375916916,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 1.12,
+            "peakRssBytes": 49557504,
+            "cgroupPeakBytes": 220377088
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11403264
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 6,
+          "hinted": false,
+          "suspendSeconds": 3.4458335,
+          "bundleBytes": 664,
+          "filesReadySeconds": 8.503647,
+          "servingSeconds": 10.953971,
+          "depsReadySeconds": 12.080476,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 12.146,
+          "commandSeconds": 16.275931416,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 1.14,
+            "peakRssBytes": 52473856,
+            "cgroupPeakBytes": 220831744
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11386880
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 7,
+          "hinted": true,
+          "suspendSeconds": 3.676798917,
+          "bundleBytes": 670,
+          "filesReadySeconds": 15.403088,
+          "servingSeconds": 17.797008,
+          "depsReadySeconds": 18.919749,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 8.897,
+          "commandSeconds": 13.237471458,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 1.14,
+            "peakRssBytes": 49872896,
+            "cgroupPeakBytes": 221503488
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11374592
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 8,
+          "hinted": false,
+          "suspendSeconds": 3.633750833,
+          "bundleBytes": 672,
+          "filesReadySeconds": 8.420156,
+          "servingSeconds": 10.817811,
+          "depsReadySeconds": 11.907678,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 11.99,
+          "commandSeconds": 16.304460458,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 1.12,
+            "peakRssBytes": 49807360,
+            "cgroupPeakBytes": 220704768
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11468800
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 9,
+          "hinted": true,
+          "suspendSeconds": 3.6091845,
+          "bundleBytes": 673,
+          "filesReadySeconds": 9.662091,
+          "servingSeconds": 12.804959,
+          "depsReadySeconds": 13.835261,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 3.883,
+          "commandSeconds": 8.012779625,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 1.11,
+            "peakRssBytes": 50274304,
+            "cgroupPeakBytes": 221630464
+          },
+          "agent": {
+            "cpuSeconds": 0.03,
+            "peakRssBytes": 11358208
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 10,
+          "hinted": false,
+          "suspendSeconds": 3.705161791,
+          "bundleBytes": 677,
+          "filesReadySeconds": 14.87128,
+          "servingSeconds": 17.861705,
+          "depsReadySeconds": 19.032567,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 20.015,
+          "commandSeconds": 24.162523666,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 1.14,
+            "peakRssBytes": 50434048,
+            "cgroupPeakBytes": 220000256
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11374592
+          },
+          "node": "node-a"
+        }
+      ],
+      "summary": {
+        "suspendSeconds": {
+          "n": 10,
+          "avg": 3.6680860039,
+          "p95": 4.217972541,
+          "min": 3.4217997909999998,
+          "max": 4.217972541
+        },
+        "bundleBytes": {
+          "n": 10,
+          "avg": 662.4,
+          "p95": 677,
+          "min": 649,
+          "max": 677
+        },
+        "filesReadySeconds": {
+          "n": 10,
+          "avg": 11.2215299,
+          "p95": 15.403088,
+          "min": 8.420156,
+          "max": 15.403088
+        },
+        "depsReadySeconds": {
+          "n": 10,
+          "avg": 15.1013478,
+          "p95": 19.032567,
+          "min": 11.907678,
+          "max": 19.032567
+        },
+        "servingSeconds": {
+          "all": {
+            "n": 10,
+            "avg": 13.959467100000001,
+            "p95": 17.861705,
+            "min": 10.817811,
+            "max": 17.861705
+          },
+          "hinted": {
+            "n": 5,
+            "avg": 14.6365424,
+            "p95": 17.797008,
+            "min": 10.832036,
+            "max": 17.797008
+          },
+          "unhinted": {
+            "n": 5,
+            "avg": 13.282391800000003,
+            "p95": 17.861705,
+            "min": 10.817811,
+            "max": 17.861705
+          }
+        },
+        "agentWaitSeconds": {
+          "all": {
+            "n": 10,
+            "avg": 10.5357,
+            "p95": 20.015,
+            "min": 2.214,
+            "max": 20.015
+          },
+          "hinted": {
+            "n": 5,
+            "avg": 6.203799999999999,
+            "p95": 8.897,
+            "min": 2.214,
+            "max": 8.897
+          },
+          "unhinted": {
+            "n": 5,
+            "avg": 14.8676,
+            "p95": 20.015,
+            "min": 11.99,
+            "max": 20.015
+          }
+        },
+        "s3PutPerCycle": {
+          "n": 10,
+          "avg": 2,
+          "p95": 2,
+          "min": 2,
+          "max": 2
+        },
+        "s3GetPerCycle": {
+          "n": 10,
+          "avg": 8,
+          "p95": 8,
+          "min": 8,
+          "max": 8
+        },
+        "sidecarCpuSeconds": {
+          "n": 10,
+          "avg": 1.131,
+          "p95": 1.16,
+          "min": 1.09,
+          "max": 1.16
+        },
+        "sidecarPeakRssBytes": {
+          "n": 10,
+          "avg": 50798182.4,
+          "p95": 54833152,
+          "min": 49532928,
+          "max": 54833152
+        },
+        "agentCpuSeconds": {
+          "n": 10,
+          "avg": 0.020999999999999998,
+          "p95": 0.03,
+          "min": 0.02,
+          "max": 0.03
+        },
+        "agentPeakRssBytes": {
+          "n": 10,
+          "avg": 11406950.4,
+          "p95": 11468800,
+          "min": 11358208,
+          "max": 11468800
+        },
+        "cacheHits": 10
+      }
+    },
+    {
+      "name": "pluggy",
+      "url": "https://github.com/pytest-dev/pluggy.git",
+      "commit": "49c07369faedfbf8689dc2d86c3330d48ea286ad",
+      "profile": "uv",
+      "image": "ghcr.io/astral-sh/uv:0.13.4-python3.12-trixie-slim",
+      "command": ".venv/bin/python -m pytest -q -p no:cacheprovider",
+      "edit": "README.rst",
+      "workspace": "sbx-workspaces/bench-pluggy",
+      "firstRun": {
+        "provisionSeconds": 10.203878125,
+        "filesReadySeconds": 7.058373,
+        "servingSeconds": 10.051132,
+        "depsInstallSeconds": 2.570162,
+        "depsSource": "Install",
+        "commandSeconds": 1.406495292,
+        "commandOutput": "........................................................................ [ 31%]\n........................................................................ [ 63%]\n........................................................................ [ 95%]\n..........                                                               [100%]\n226 passed in 0.51s"
+      },
+      "firstSuspend": {
+        "n": 0,
+        "hinted": false,
+        "suspendSeconds": 4.096782,
+        "bundleBytes": 633,
+        "filesReadySeconds": 8.12236,
+        "servingSeconds": 11.242345,
+        "depsReadySeconds": 11.65071,
+        "depsSource": "Cache",
+        "agentWaitSeconds": 12.485,
+        "commandSeconds": 14.042084041,
+        "s3": {
+          "putClass": 3,
+          "getClass": 9,
+          "byOp": {
+            "broker head": 4,
+            "controller get": 1,
+            "controller head": 1,
+            "controller put": 1,
+            "pods get bases": 1,
+            "pods get deps": 1,
+            "pods get snapshots": 1,
+            "pods put deps": 1,
+            "pods put snapshots": 1
+          }
+        },
+        "sidecar": {
+          "cpuSeconds": 0.24,
+          "peakRssBytes": 48062464,
+          "cgroupPeakBytes": 60583936
+        },
+        "agent": {
+          "cpuSeconds": 0.02,
+          "peakRssBytes": 11427840
+        },
+        "node": "node-a"
+      },
+      "depArchiveBytes": 9453614,
+      "sandboxUsdPerHour": 0.012916265410958904,
+      "cycles": [
+        {
+          "n": 1,
+          "hinted": true,
+          "suspendSeconds": 3.8723555,
+          "bundleBytes": 637,
+          "filesReadySeconds": 9.061167,
+          "servingSeconds": 11.880062,
+          "depsReadySeconds": 12.364721,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 3.143,
+          "commandSeconds": 4.679497916,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 0.23,
+            "peakRssBytes": 47652864,
+            "cgroupPeakBytes": 59990016
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11452416
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 2,
+          "hinted": false,
+          "suspendSeconds": 3.861154208,
+          "bundleBytes": 637,
+          "filesReadySeconds": 9.411047,
+          "servingSeconds": 11.817134,
+          "depsReadySeconds": 12.178256,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 13.01,
+          "commandSeconds": 14.560746291,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 0.23,
+            "peakRssBytes": 47542272,
+            "cgroupPeakBytes": 59400192
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11268096
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 3,
+          "hinted": true,
+          "suspendSeconds": 3.99529375,
+          "bundleBytes": 641,
+          "filesReadySeconds": 9.895196,
+          "servingSeconds": 12.912257,
+          "depsReadySeconds": 13.263637,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 3.32,
+          "commandSeconds": 4.943436917,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 0.22,
+            "peakRssBytes": 47423488,
+            "cgroupPeakBytes": 59777024
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11399168
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 4,
+          "hinted": false,
+          "suspendSeconds": 3.997339166,
+          "bundleBytes": 642,
+          "filesReadySeconds": 9.946835,
+          "servingSeconds": 12.830926999999999,
+          "depsReadySeconds": 13.149591,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 13.982,
+          "commandSeconds": 15.554706291,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 0.22,
+            "peakRssBytes": 48132096,
+            "cgroupPeakBytes": 60616704
+          },
+          "agent": {
+            "cpuSeconds": 0.03,
+            "peakRssBytes": 11288576
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 5,
+          "hinted": true,
+          "suspendSeconds": 4.325995084,
+          "bundleBytes": 647,
+          "filesReadySeconds": 9.417264,
+          "servingSeconds": 11.828049,
+          "depsReadySeconds": 12.147505,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 2.101,
+          "commandSeconds": 3.593259833,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 0.23,
+            "peakRssBytes": 47247360,
+            "cgroupPeakBytes": 59355136
+          },
+          "agent": {
+            "cpuSeconds": 0.03,
+            "peakRssBytes": 11210752
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 6,
+          "hinted": false,
+          "suspendSeconds": 3.996493291,
+          "bundleBytes": 651,
+          "filesReadySeconds": 10.53846,
+          "servingSeconds": 12.886115,
+          "depsReadySeconds": 13.194438,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 14.038,
+          "commandSeconds": 15.566584834,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 0.23,
+            "peakRssBytes": 48041984,
+            "cgroupPeakBytes": 60182528
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11374592
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 7,
+          "hinted": true,
+          "suspendSeconds": 4.485889208,
+          "bundleBytes": 656,
+          "filesReadySeconds": 10.014893,
+          "servingSeconds": 13.747135,
+          "depsReadySeconds": 14.115478,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 4.83,
+          "commandSeconds": 6.390679209,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 0.24,
+            "peakRssBytes": 47476736,
+            "cgroupPeakBytes": 60129280
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11300864
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 8,
+          "hinted": false,
+          "suspendSeconds": 4.265519041,
+          "bundleBytes": 658,
+          "filesReadySeconds": 8.430062,
+          "servingSeconds": 10.854779,
+          "depsReadySeconds": 11.191478,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 11.982,
+          "commandSeconds": 13.494202125,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 0.23,
+            "peakRssBytes": 46465024,
+            "cgroupPeakBytes": 58970112
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11358208
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 9,
+          "hinted": true,
+          "suspendSeconds": 3.296794833,
+          "bundleBytes": 661,
+          "filesReadySeconds": 10.82443,
+          "servingSeconds": 13.884065,
+          "depsReadySeconds": 14.340031,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 4.955,
+          "commandSeconds": 6.4340515,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 0.22,
+            "peakRssBytes": 47996928,
+            "cgroupPeakBytes": 59904000
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11239424
+          },
+          "node": "node-a"
+        },
+        {
+          "n": 10,
+          "hinted": false,
+          "suspendSeconds": 4.181302833,
+          "bundleBytes": 665,
+          "filesReadySeconds": 9.610085,
+          "servingSeconds": 11.974926,
+          "depsReadySeconds": 12.389673,
+          "depsSource": "Cache",
+          "agentWaitSeconds": 13.115,
+          "commandSeconds": 14.680235084,
+          "s3": {
+            "putClass": 2,
+            "getClass": 8,
+            "byOp": {
+              "broker head": 3,
+              "controller get": 1,
+              "controller head": 1,
+              "controller put": 1,
+              "pods get bases": 1,
+              "pods get deps": 1,
+              "pods get snapshots": 1,
+              "pods put snapshots": 1
+            }
+          },
+          "sidecar": {
+            "cpuSeconds": 0.23,
+            "peakRssBytes": 48070656,
+            "cgroupPeakBytes": 59920384
+          },
+          "agent": {
+            "cpuSeconds": 0.02,
+            "peakRssBytes": 11390976
+          },
+          "node": "node-a"
+        }
+      ],
+      "summary": {
+        "suspendSeconds": {
+          "n": 10,
+          "avg": 4.0278136914000005,
+          "p95": 4.485889208,
+          "min": 3.296794833,
+          "max": 4.485889208
+        },
+        "bundleBytes": {
+          "n": 10,
+          "avg": 649.5,
+          "p95": 665,
+          "min": 637,
+          "max": 665
+        },
+        "filesReadySeconds": {
+          "n": 10,
+          "avg": 9.7149439,
+          "p95": 10.82443,
+          "min": 8.430062,
+          "max": 10.82443
+        },
+        "depsReadySeconds": {
+          "n": 10,
+          "avg": 12.8334808,
+          "p95": 14.340031,
+          "min": 11.191478,
+          "max": 14.340031
+        },
+        "servingSeconds": {
+          "all": {
+            "n": 10,
+            "avg": 12.461544900000002,
+            "p95": 13.884065,
+            "min": 10.854779,
+            "max": 13.884065
+          },
+          "hinted": {
+            "n": 5,
+            "avg": 12.850313599999998,
+            "p95": 13.884065,
+            "min": 11.828049,
+            "max": 13.884065
+          },
+          "unhinted": {
+            "n": 5,
+            "avg": 12.072776200000002,
+            "p95": 12.886115,
+            "min": 10.854779,
+            "max": 12.886115
+          }
+        },
+        "agentWaitSeconds": {
+          "all": {
+            "n": 10,
+            "avg": 8.4476,
+            "p95": 14.038,
+            "min": 2.101,
+            "max": 14.038
+          },
+          "hinted": {
+            "n": 5,
+            "avg": 3.6698,
+            "p95": 4.955,
+            "min": 2.101,
+            "max": 4.955
+          },
+          "unhinted": {
+            "n": 5,
+            "avg": 13.225399999999999,
+            "p95": 14.038,
+            "min": 11.982,
+            "max": 14.038
+          }
+        },
+        "s3PutPerCycle": {
+          "n": 10,
+          "avg": 2,
+          "p95": 2,
+          "min": 2,
+          "max": 2
+        },
+        "s3GetPerCycle": {
+          "n": 10,
+          "avg": 8,
+          "p95": 8,
+          "min": 8,
+          "max": 8
+        },
+        "sidecarCpuSeconds": {
+          "n": 10,
+          "avg": 0.22800000000000004,
+          "p95": 0.24,
+          "min": 0.22,
+          "max": 0.24
+        },
+        "sidecarPeakRssBytes": {
+          "n": 10,
+          "avg": 47604940.8,
+          "p95": 48132096,
+          "min": 46465024,
+          "max": 48132096
+        },
+        "agentCpuSeconds": {
+          "n": 10,
+          "avg": 0.022,
+          "p95": 0.03,
+          "min": 0.02,
+          "max": 0.03
+        },
+        "agentPeakRssBytes": {
+          "n": 10,
+          "avg": 11328307.2,
+          "p95": 11452416,
+          "min": 11210752,
+          "max": 11452416
+        },
+        "cacheHits": 10
+      }
+    }
+  ],
+  "costsim": {
+    "mean": {
+      "wakeServeSeconds": 13.210506000000002,
+      "wakeDepsSeconds": 13.9674143,
+      "suspendSeconds": 3.8479498476500003,
+      "putRequestsPerCycle": 2,
+      "getRequestsPerCycle": 8,
+      "snapshotBytes": 655.95,
+      "depArchiveBytes": 14703513.5,
+      "sandboxUsdPerHour": 0.012916265410958904
+    },
+    "perRepo": {
+      "graphql-js": {
+        "wakeServeSeconds": 13.959467100000001,
+        "wakeDepsSeconds": 15.1013478,
+        "suspendSeconds": 3.6680860039,
+        "putRequestsPerCycle": 2,
+        "getRequestsPerCycle": 8,
+        "snapshotBytes": 662.4,
+        "depArchiveBytes": 19953413,
+        "sandboxUsdPerHour": 0.012916265410958904
+      },
+      "pluggy": {
+        "wakeServeSeconds": 12.461544900000002,
+        "wakeDepsSeconds": 12.8334808,
+        "suspendSeconds": 4.0278136914000005,
+        "putRequestsPerCycle": 2,
+        "getRequestsPerCycle": 8,
+        "snapshotBytes": 649.5,
+        "depArchiveBytes": 9453614,
+        "sandboxUsdPerHour": 0.012916265410958904
+      }
+    }
+  }
+}
