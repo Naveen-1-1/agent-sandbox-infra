@@ -1,4 +1,4 @@
-# The AWS environment (aws branch): EKS, S3 and ECR from infra/terraform,
+# The AWS environment: EKS, S3 and ECR from infra/terraform,
 # the platform on top, the benchmark on it, and a checked teardown. Nothing
 # is created or destroyed without a saved plan and APPROVED=yes; see
 # hack/aws.sh. It uses your AWS CLI credentials and bin/kubeconfig-aws.

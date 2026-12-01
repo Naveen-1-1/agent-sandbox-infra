@@ -236,5 +236,5 @@ ui: ## Print a link that opens the web UI signed in as admin (run `make kind-up 
 	@SBX_TOKEN=$$(kubectl -n $(NAMESPACE) get secret sbx-gateway-admin -o jsonpath='{.data.token}' | base64 -d) \
 	  bin/sbxctl ui
 
-# The AWS environment (aws branch).
+# The AWS environment: EKS, S3 and ECR (aws.mk).
 include aws.mk
