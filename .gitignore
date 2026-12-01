@@ -1,5 +1,6 @@
 # Local-only docs: plans, phase notes, ADRs, scratch. Never committed.
 notes/
+temp/
 
 # Downloaded datasets and their exports (make tracelab-data)
 data/
@@ -34,3 +35,4 @@ infra/terraform/*.tfstate.*
 infra/terraform/*.tfplan
 infra/terraform/*.tfplan.json
 infra/terraform/*.auto.tfvars
+infra/terraform/*.done
