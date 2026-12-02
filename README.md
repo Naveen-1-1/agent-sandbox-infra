@@ -16,17 +16,14 @@ Built on [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agen
 
 ## Results
 
-| What | Result | Source |
-|---|---|---|
-| Agent's wait on a wake from sleep (EKS) | **14.0 s → 4.9 s** with a wake-hint | [bench](results/bench-aws-2026-10-21.json) |
-| Cost vs a 15-min idle timeout | **31% less** compute | [cost report](results/cost-report-aws-2026-10-21.md) |
-| Cost vs never sleeping | 86.6% less | [cost report](results/cost-report-aws-2026-10-21.md) |
-| Storage per sleeping workspace | ~650 B git bundle in S3 | [bench](results/bench-aws-2026-10-21.json) |
-| 600 concurrent requests to one sleeping workspace | exactly 1 wake | [e2e test](test/e2e/gateway_test.go) |
-| Controller crashed after each of 28 side effects | no disk deleted before its snapshot is saved | [test](internal/controller/workspace/crash_test.go) |
+| What | Result |
+|---|---|
+| Agent's wait on a wake from sleep (EKS) | **14.0 s → 4.9 s** with a wake-hint |
+| Cost vs a 15-min idle timeout | **31% less** compute |
+| Storage per sleeping workspace | ~650 B git bundle in S3 |
 
-Costs come from replaying 2,506 real Claude Code and Codex sessions with the EKS bench's wake
-times at AWS list prices. They are simulated, not taken from an AWS bill.
+Measured with `make aws-bench` and `make cost-report`; raw output in [results/](results/).
+Costs replay 2,506 real Claude Code and Codex sessions at AWS list prices, so they're simulated, not billed.
 
 ## Why
 
