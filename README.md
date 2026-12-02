@@ -6,7 +6,11 @@ as git bundles and wakes them while the LLM is still thinking, so the agent bare
 Built on [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) v1.0.7
 (extended, not forked).
 
-<!-- screenshot: hidden-wake timeline -->
+<p align="center">
+  <img src="docs/images/hidden-wake.jpg" width="760"
+       alt="Web UI comparing the same user message to a sleeping sandbox: the agent waits 7.1 s without a wake-hint and 0 ms with one">
+</p>
+<p align="center"><sub>The web UI on a local kind cluster: the same message to a sleeping sandbox, without and with a wake-hint.</sub></p>
 
 ## Results
 
