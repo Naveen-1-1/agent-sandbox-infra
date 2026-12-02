@@ -38,7 +38,10 @@ spec:
           args:
             - mini
             - -dir=/data
-            - -ip=$(POD_IP)
+            # Its master, volume and filer run in this one container and save
+            # each other's address in /data: a pod IP would break every read
+            # once the pod comes back with a new one.
+            - -ip=127.0.0.1
             - -ip.bind=0.0.0.0
             - -s3.port={{ .Values.service.port }}
             - -s3.config=/etc/seaweedfs/s3.json
@@ -48,9 +51,6 @@ spec:
             - -webdav=false
             - -s3.port.iceberg=0
             - -s3.port.lance=0
-          env:
-            - name: POD_IP
-              valueFrom: {fieldRef: {fieldPath: status.podIP}}
           ports:
             - {name: s3, containerPort: {{ .Values.service.port }}}
             - {name: metrics, containerPort: {{ .Values.metrics.port }}}
