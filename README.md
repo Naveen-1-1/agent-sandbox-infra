@@ -1,5 +1,7 @@
 # Agent Sandbox Infrastructure
 
+[![CI](https://github.com/Naveen-1-1/agent-sandbox-infra/actions/workflows/ci.yml/badge.svg)](https://github.com/Naveen-1-1/agent-sandbox-infra/actions/workflows/ci.yml)
+
 A Kubernetes platform on **Amazon EKS** that puts idle AI-agent sandboxes to sleep in **Amazon S3**
 as git bundles and wakes them while the LLM is still thinking, so the agent barely waits.
 
