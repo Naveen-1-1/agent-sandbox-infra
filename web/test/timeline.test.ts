@@ -129,3 +129,19 @@ describe("firstCommand", () => {
     expect(firstCommand(undefined)).toBe("git status --short --branch");
   });
 });
+
+describe("layout while the wake is under way", () => {
+  it("shows the command as held, not running, until the sandbox serves", () => {
+    const r = reply({ hinted: false, commandAt: start + 10_000 });
+    const waking = workspace({ phase: "Waking", epoch: 1 });
+    const l = layout(r, waking, start + 12_000);
+    expect(l.spans.find((s) => s.lane === "command")).toMatchObject({ kind: "held", start: 10_000, end: 12_000 });
+    expect(l.spans.find((s) => s.lane === "wake")).toMatchObject({ label: "waking…", start: 10_000, end: 12_000 });
+  });
+
+  it("shows it running once the sandbox is awake", () => {
+    const r = reply({ hinted: false, commandAt: start + 10_000 });
+    const l = layout(r, workspace({ phase: "Running", epoch: 1 }), start + 11_000);
+    expect(l.spans.find((s) => s.lane === "command")?.kind).toBe("run");
+  });
+});

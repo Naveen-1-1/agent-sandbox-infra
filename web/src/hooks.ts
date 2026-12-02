@@ -4,6 +4,7 @@ import { Api, ApiError, errorText, type Workspace } from "./api.ts";
 import { emptyFleet, fleetReducer, type Fleet } from "./fleet.ts";
 import { backoff, readEvents } from "./sse.ts";
 import { parseRoute, routePath, type Route } from "./session.ts";
+import { product } from "./words.ts";
 
 // useFleet keeps the workspace list live from the event stream, and
 // reconnects with backoff when the stream drops. onUnauthorized is called
@@ -58,16 +59,21 @@ export function useFleet(api: Api, onUnauthorized: () => void): Fleet {
 }
 
 // useRoute follows the address bar.
-export function useRoute(): [Route, (r: Route) => void] {
+// replace changes the current history entry instead of adding one, for a
+// selection the page made by itself.
+export function useRoute(): [Route, (r: Route, replace?: boolean) => void] {
   const [route, setRoute] = useState(() => parseRoute(location.pathname));
   useEffect(() => {
     const onPop = () => setRoute(parseRoute(location.pathname));
     addEventListener("popstate", onPop);
     return () => removeEventListener("popstate", onPop);
   }, []);
-  const go = useCallback((r: Route) => {
+  const go = useCallback((r: Route, replace = false) => {
     const path = routePath(r);
-    if (path !== location.pathname) history.pushState(null, "", path);
+    if (path !== location.pathname) {
+      if (replace) history.replaceState(null, "", path);
+      else history.pushState(null, "", path);
+    }
     setRoute(r);
   }, []);
   return [route, go];
@@ -83,4 +89,11 @@ export function useNow(active: boolean, every = 250): number {
     return () => clearInterval(t);
   }, [active, every]);
   return now;
+}
+
+// useTitle names the browser tab after the page.
+export function useTitle(page?: string) {
+  useEffect(() => {
+    document.title = page ? `${page} · ${product}` : product;
+  }, [page]);
 }

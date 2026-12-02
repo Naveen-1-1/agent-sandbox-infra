@@ -50,10 +50,11 @@ export function fleetReducer(s: Fleet, a: FleetAction): Fleet {
   }
 }
 
-// sorted lists workspaces newest first.
+// sorted lists workspaces newest first, then by name ("load-2" before
+// "load-10").
 export function sorted(f: Fleet): Workspace[] {
   return Object.values(f.items).sort(
-    (a, b) => b.createdAt.localeCompare(a.createdAt) || key(a).localeCompare(key(b)),
+    (a, b) => b.createdAt.localeCompare(a.createdAt) || key(a).localeCompare(key(b), undefined, { numeric: true }),
   );
 }
 

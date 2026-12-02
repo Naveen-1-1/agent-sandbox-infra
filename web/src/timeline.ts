@@ -85,6 +85,9 @@ export function layout(r: Reply, live: Workspace | undefined, now: number): Layo
     stage("deps", st.deps, "dependencies");
     const neededDeps = (r.result?.depsWaitedMillis ?? 0) > 0;
     wakeEnd = neededDeps && st.deps !== undefined ? anchor + st.deps : servingAt;
+  } else if (!r.doneAt && anchor !== undefined && ws && ws.phase !== "Running") {
+    // The wake has started but its stages aren't known yet.
+    spans.push({ lane: "wake", kind: "pod", start: anchor, end: Math.max(anchor, now - r.messageAt), label: "waking…" });
   }
 
   let waitedMs: number | undefined;
@@ -94,16 +97,21 @@ export function layout(r: Reply, live: Workspace | undefined, now: number): Layo
     if (res) {
       waitedMs = res.waitedMillis + res.depsWaitedMillis;
       if (res.waitedMillis > 0) {
-        spans.push({ lane: "command", kind: "held", start: at, end: at + res.waitedMillis, label: "held for the wake" });
+        spans.push({ lane: "command", kind: "held", start: at, end: at + res.waitedMillis, label: "agent waits for the wake" });
         at += res.waitedMillis;
       }
       if (res.depsWaitedMillis > 0) {
-        spans.push({ lane: "command", kind: "depsHeld", start: at, end: at + res.depsWaitedMillis, label: "held for dependencies" });
+        spans.push({ lane: "command", kind: "depsHeld", start: at, end: at + res.depsWaitedMillis, label: "agent waits for packages" });
         at += res.depsWaitedMillis;
       }
     }
     const done = (r.doneAt ?? now) - r.messageAt;
-    spans.push({ lane: "command", kind: "run", start: Math.min(at, done), end: done, label: r.command });
+    if (!res && !r.doneAt && ws && ws.phase !== "Running") {
+      // Still held: the sandbox isn't serving yet, so the command can't run.
+      spans.push({ lane: "command", kind: "held", start: at, end: done, label: "waiting for the wake" });
+    } else {
+      spans.push({ lane: "command", kind: "run", start: Math.min(at, done), end: done, label: r.command });
+    }
   }
 
   const end = spans.reduce((m, s) => Math.max(m, s.end), 0);

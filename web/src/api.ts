@@ -201,7 +201,12 @@ async function apiError(resp: Response): Promise<ApiError> {
 }
 
 export function errorText(err: unknown): string {
-  if (err instanceof ApiError) return err.code ? `${err.message} (${err.code})` : err.message;
+  if (err instanceof ApiError) {
+    if (err.status === 401) return "That token wasn't accepted. Check it and try again.";
+    return err.code ? `${err.message} (${err.code})` : err.message;
+  }
+  // fetch rejects with a TypeError when the gateway can't be reached at all.
+  if (err instanceof TypeError) return "Can't reach the gateway. Check that it's running, then try again.";
   if (err instanceof Error) return err.message;
   return String(err);
 }

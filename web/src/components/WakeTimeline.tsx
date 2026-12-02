@@ -8,15 +8,19 @@ const lanes: { id: Span["lane"]; name: string }[] = [
 ];
 
 const legend: { kind: Span["kind"]; label: string }[] = [
-  { kind: "thinking", label: "thinking" },
+  { kind: "thinking", label: "LLM thinking" },
   { kind: "pod", label: "pod scheduled" },
   { kind: "files", label: "files restored" },
   { kind: "serving", label: "serving" },
-  { kind: "deps", label: "dependencies" },
-  { kind: "held", label: "held for the wake" },
-  { kind: "depsHeld", label: "held for dependencies" },
-  { kind: "run", label: "command" },
+  { kind: "deps", label: "packages restored" },
+  { kind: "held", label: "agent waits for the wake" },
+  { kind: "depsHeld", label: "agent waits for packages" },
+  { kind: "run", label: "command runs" },
 ];
+
+// A span narrower than this share of the axis shows no label: the legend
+// and its tooltip name it.
+const minLabelShare = 0.1;
 
 // WakeTimeline draws one reply: the LLM thinking, the sandbox waking and
 // the agent's command, on one time axis from the user's message. Replies
@@ -46,7 +50,7 @@ export function WakeTimeline({ reply, live, now, minEnd = 0 }: { reply: Reply; l
                     style={{ left: pct(s.start), width: `max(3px, calc(${pct(s.end)} - ${pct(s.start)}))` }}
                     title={`${s.label}: ${secs(s.start)} to ${secs(s.end)}`}
                   >
-                    <span>{s.label}</span>
+                    {(s.end - s.start) / span >= minLabelShare && <span>{s.label}</span>}
                   </div>
                 ))}
             </div>
